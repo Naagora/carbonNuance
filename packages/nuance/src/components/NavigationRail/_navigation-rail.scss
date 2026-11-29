@@ -1,0 +1,431 @@
+//
+// Navigation rail da Nuance (HT-007). Medidas do componente "Navigation rail"
+// da biblioteca Nuance | Carbon Design System. Todas as cores vêm de tokens do
+// Carbon (custom properties --cds-*) ou dos tokens da marca do tema; não há cor fixa.
+//
+
+@use '@carbon/styles/scss/theme' as theme;
+@use '@carbon/styles/scss/type' as type;
+@use '@carbon/styles/scss/spacing' as spacing;
+
+$rail-compact: 64px;
+$rail-expanded: 280px;
+$item-height: 56px;
+
+.nuance-rail {
+  box-sizing: border-box;
+  font-family: inherit;
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Rail lateral (a partir de 672 px)
+// ---------------------------------------------------------------------------
+
+.nuance-rail--compact,
+.nuance-rail--expanded {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  // RT 02: altura toda da tela; o playground sobrescreve para 912 px.
+  block-size: var(--nuance-rail-height, 100dvh);
+  border-inline-end: 1px solid theme.$border-subtle-00;
+  background-color: theme.$background;
+  color: theme.$text-primary;
+}
+
+.nuance-rail--compact {
+  inline-size: $rail-compact;
+}
+
+.nuance-rail--expanded {
+  inline-size: $rail-expanded;
+}
+
+// RT 04: logo com 64 px de altura.
+.nuance-rail__brand {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  block-size: 64px;
+  overflow: hidden;
+
+  .nuance-rail--expanded & {
+    padding-inline: spacing.$spacing-05;
+  }
+
+  .nuance-rail--compact & {
+    justify-content: center;
+  }
+}
+
+// RT 10: botão do Carbon no topo do rail, sobre a borda direita.
+.nuance-rail__toggle-wrap {
+  position: absolute;
+  z-index: 2;
+  inset-block-start: 0;
+  inset-inline-start: 100%;
+  line-height: 0;
+}
+
+// RT 04: divisores com 1 px.
+.nuance-rail__divider {
+  flex-shrink: 0;
+  block-size: 1px;
+  background-color: theme.$border-subtle-00;
+}
+
+// RT 04: navegação principal com 16 px no topo e destinos de 56 px sem espaço entre eles.
+.nuance-rail__items {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+
+  .nuance-rail--compact > &,
+  .nuance-rail--expanded > & {
+    padding-block-start: spacing.$spacing-05;
+  }
+
+  > li {
+    display: block;
+  }
+
+  // O Tooltip do Carbon envolve o link num span inline; ele precisa ocupar a linha toda.
+  .cds--popover-container {
+    display: block;
+  }
+}
+
+.nuance-rail__spacer {
+  flex: 1 1 auto;
+  min-block-size: 0;
+}
+
+// ---------------------------------------------------------------------------
+// Destino (".Navigation Rail Item")
+// ---------------------------------------------------------------------------
+
+.nuance-rail__link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  block-size: $item-height;
+  inline-size: 100%;
+  text-decoration: none;
+  color: theme.$text-secondary;
+  cursor: pointer;
+  outline: none;
+
+  .nuance-rail--compact & {
+    justify-content: center;
+  }
+
+  // RT 08: 16 px de margem à esquerda e 16 px entre o ícone e o rótulo.
+  .nuance-rail--expanded &,
+  .nuance-rail__mobile-menu & {
+    gap: spacing.$spacing-05;
+    padding-inline: spacing.$spacing-05;
+  }
+
+  // RT 16: hover, pressionado e foco pelos tokens do Carbon.
+  &:hover {
+    background-color: theme.$background-hover;
+  }
+
+  &:active {
+    background-color: theme.$background-active;
+  }
+
+  &:focus-visible {
+    outline: 2px solid theme.$focus;
+    outline-offset: -2px;
+  }
+}
+
+// RT 06: selecionado com background-selected, faixa de 3 px border-interactive
+// na borda esquerda, ícone icon-primary e rótulo text-primary.
+.nuance-rail__link--active {
+  background-color: theme.$background-selected;
+  box-shadow: inset 3px 0 0 0 theme.$border-interactive;
+  color: theme.$text-primary;
+
+  &:hover {
+    background-color: theme.$background-selected-hover;
+  }
+
+  &:active {
+    background-color: theme.$background-active;
+  }
+}
+
+// RT 09: destino sem clique com aparência de não selecionado, sem hover e com o cursor padrão.
+.nuance-rail__link--disabled,
+.nuance-rail__link--disabled:hover,
+.nuance-rail__link--disabled:active {
+  background-color: transparent;
+  cursor: default;
+}
+
+// RT 06 e RT 07: ícone icon-primary no selecionado e icon-secondary nos demais.
+.nuance-rail__icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  color: theme.$icon-secondary;
+
+  svg {
+    fill: currentColor;
+  }
+
+  .nuance-rail__link--active &,
+  .nuance-rail__bar-item--active & {
+    color: theme.$icon-primary;
+  }
+}
+
+// RT 08: rótulo em IBM Plex Sans SemiBold 14 (heading-compact-01).
+.nuance-rail__label {
+  @include type.type-style('heading-compact-01');
+
+  flex: 1 1 auto;
+  min-inline-size: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// ---------------------------------------------------------------------------
+// Perfil (RT 12 e RT 13)
+// ---------------------------------------------------------------------------
+
+.nuance-rail__footer {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.nuance-rail__profile {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  color: theme.$text-primary;
+  cursor: pointer;
+  text-align: start;
+  font: inherit;
+  outline: none;
+
+  &:hover {
+    background-color: theme.$background-hover;
+  }
+
+  &:active {
+    background-color: theme.$background-active;
+  }
+
+  &:focus-visible {
+    outline: 2px solid theme.$focus;
+    outline-offset: -2px;
+  }
+}
+
+// RT 04: perfil com 64 px de altura.
+.nuance-rail__profile--rail-expanded {
+  gap: spacing.$spacing-03;
+  block-size: 64px;
+  inline-size: 100%;
+  padding-inline: spacing.$spacing-05;
+}
+
+.nuance-rail__profile--rail-compact {
+  justify-content: center;
+  block-size: 64px;
+  inline-size: 100%;
+}
+
+// RT 13: o nome ocupa uma linha e termina em reticências.
+.nuance-rail__user-name {
+  @include type.type-style('heading-compact-01');
+
+  flex: 1 1 auto;
+  min-inline-size: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// RT 12: avatar redondo de 32 px; iniciais text-inverse em background-inverse.
+.nuance-rail__avatar {
+  @include type.type-style('heading-compact-01');
+
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  block-size: 32px;
+  inline-size: 32px;
+  overflow: hidden;
+  border-radius: 50%;
+  background-color: theme.$background-inverse;
+  color: theme.$text-inverse;
+
+  img {
+    display: block;
+    block-size: 100%;
+    inline-size: 100%;
+    object-fit: cover;
+  }
+}
+
+.nuance-rail__avatar--photo {
+  background-color: transparent;
+}
+
+.nuance-rail__profile-menu {
+  position: absolute;
+  z-index: 9000;
+}
+
+.nuance-rail__profile-menu--rail {
+  inset-block-end: 0;
+  inset-inline-start: 100%;
+}
+
+.nuance-rail__profile-menu--mobile {
+  inset-block-end: 100%;
+  inset-inline-end: 0;
+}
+
+// ---------------------------------------------------------------------------
+// Barra inferior da versão mobile (RT 19, ".Navigation Bar Item")
+// ---------------------------------------------------------------------------
+
+.nuance-rail--mobile {
+  position: relative;
+  inline-size: 100%;
+  border-block-start: 1px solid theme.$border-subtle-00;
+  background-color: theme.$background;
+  color: theme.$text-primary;
+}
+
+.nuance-rail__bar {
+  display: flex;
+}
+
+.nuance-rail__bar-cell {
+  display: flex;
+  flex: 1 1 0;
+  min-inline-size: 0;
+}
+
+.nuance-rail__bar-item,
+.nuance-rail--mobile .nuance-rail__profile {
+  position: relative;
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 2px;
+  align-items: center;
+  justify-content: center;
+  block-size: 64px;
+  min-inline-size: 0;
+  margin: 0;
+  padding: 7px 4px;
+  border: 0;
+  background: transparent;
+  color: theme.$text-secondary;
+  text-decoration: none;
+  font: inherit;
+  cursor: pointer;
+  outline: none;
+
+  &:hover {
+    background-color: theme.$background-hover;
+  }
+
+  &:active {
+    background-color: theme.$background-active;
+  }
+
+  &:focus-visible {
+    outline: 2px solid theme.$focus;
+    outline-offset: -2px;
+  }
+
+  // Ícone de 24 px numa área de 32 px.
+  .nuance-rail__icon {
+    block-size: 32px;
+    inline-size: 32px;
+  }
+}
+
+// Seleção com background-selected e faixa de 3 px na borda superior.
+.nuance-rail__bar-item--active {
+  background-color: theme.$background-selected;
+  box-shadow: inset 0 3px 0 0 theme.$border-interactive;
+  color: theme.$text-primary;
+
+  &:hover {
+    background-color: theme.$background-selected-hover;
+  }
+}
+
+.nuance-rail__bar-item--disabled,
+.nuance-rail__bar-item--disabled:hover,
+.nuance-rail__bar-item--disabled:active {
+  background-color: transparent;
+  cursor: default;
+}
+
+// Rótulo em label-01 (12 px).
+.nuance-rail__bar-label {
+  @include type.type-style('label-01');
+
+  max-inline-size: 100%;
+  overflow: hidden;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// Menu aberto: lista dos demais destinos logo acima da barra (exemplo do quadro de avaliação).
+.nuance-rail__mobile-menu {
+  position: absolute;
+  z-index: 8000;
+  inset-block-end: 100%;
+  inset-inline: 0;
+  border: 1px solid theme.$border-subtle-00;
+  border-block-end: 0;
+  background-color: theme.$background;
+}
+
+// ---------------------------------------------------------------------------
+// Logo (RT 20)
+// ---------------------------------------------------------------------------
+
+.nuance-logo {
+  display: block;
+  flex-shrink: 0;
+}
+
+.nuance-logo__primary {
+  fill: var(--cds-logo-primary);
+}
+
+.nuance-logo__accent {
+  fill: var(--cds-logo-accent);
+}

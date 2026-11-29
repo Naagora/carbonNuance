@@ -1,0 +1,45 @@
+/*
+ * IBM Plex (licença SIL OFL 1.1, ver LICENSE-IBM-Plex.txt), subconjunto Latin1.
+ * Os arquivos ficam no pacote e o build os embute no CSS como data URI, para não
+ * depender da CDN da IBM nem de caminhos relativos dentro de uma code layer do Figma.
+ */
+
+@font-face {
+  font-display: swap;
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 300;
+  src: url('./IBMPlexSans-Light-Latin1.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: url('./IBMPlexSans-Regular-Latin1.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'IBM Plex Sans';
+  font-style: italic;
+  font-weight: 400;
+  src: url('./IBMPlexSans-Italic-Latin1.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 600;
+  src: url('./IBMPlexSans-SemiBold-Latin1.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  src: url('./IBMPlexMono-Regular-Latin1.woff2') format('woff2');
+}

@@ -1,0 +1,291 @@
+/* Estilos só do playground. Cores sempre pelos tokens do Carbon. */
+
+body {
+  margin: 0;
+}
+
+.pg-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 10000;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 8px 56px;
+  background: var(--cds-layer-01);
+  border-bottom: 1px solid var(--cds-border-subtle-01);
+  font-size: 14px;
+}
+
+.pg-toolbar .cds--content-switcher {
+  width: 420px;
+}
+
+.pg-board {
+  min-height: 100vh;
+  padding: 56px;
+}
+
+.pg-board__header h1 {
+  margin: 0 0 16px;
+  font-size: 28px;
+  line-height: 36px;
+}
+
+.pg-board__header p,
+.pg-note {
+  max-width: 900px;
+  color: var(--cds-text-secondary);
+  font-size: 14px;
+}
+
+.pg-section {
+  margin-top: 56px;
+}
+
+.pg-section h2 {
+  margin: 0 0 20px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.pg-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+  align-items: flex-start;
+}
+
+.pg-column {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pg-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 352px);
+  gap: 12px 16px;
+}
+
+.pg-figure {
+  margin: 0;
+}
+
+.pg-figure figcaption {
+  margin-top: 8px;
+  color: var(--cds-text-secondary);
+  font-size: 12px;
+  line-height: 16px;
+}
+
+/* Rail com a altura das variantes do Figma (912 px) e espaço para o botão externo. */
+.pg-rail-frame {
+  --nuance-rail-height: 912px;
+  position: relative;
+  display: inline-block;
+  padding-right: 40px;
+}
+
+.pg-rail-frame .nuance-rail {
+  position: relative;
+}
+
+/* Só a lista de destinos, como os itens soltos do quadro. */
+.pg-items-only.nuance-rail {
+  --nuance-rail-height: auto;
+  position: relative;
+  border: 0;
+  background: transparent;
+}
+
+.pg-items-only > .nuance-rail__brand,
+.pg-items-only > .nuance-rail__toggle-wrap,
+.pg-items-only > .nuance-rail__divider,
+.pg-items-only > .nuance-rail__spacer,
+.pg-items-only > .nuance-rail__footer {
+  display: none;
+}
+
+.pg-items-only > .nuance-rail__items {
+  padding-top: 0 !important;
+}
+
+.pg-items-only-frame {
+  display: inline-block;
+  padding-right: 200px;
+  background: var(--cds-background);
+}
+
+.pg-item-states {
+  display: flex;
+  gap: 8px;
+}
+
+.pg-item-clip {
+  background: var(--cds-background);
+}
+
+/* Estados forçados para espelhar o quadro (o componente usa :hover, :active e :focus-visible). */
+.pg-force-hover .nuance-rail__link {
+  background-color: var(--cds-background-hover);
+}
+
+.pg-force-hover .nuance-rail__link--active {
+  background-color: var(--cds-background-selected-hover);
+}
+
+.pg-force-pressionado .nuance-rail__link,
+.pg-force-pressionado .nuance-rail__link--active {
+  background-color: var(--cds-background-active);
+}
+
+.pg-force-foco .nuance-rail__link {
+  outline: 2px solid var(--cds-focus);
+  outline-offset: -2px;
+}
+
+/* Recortes do quadro. */
+.pg-profile-crop {
+  width: 320px;
+  height: 140px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+
+.pg-profile-crop .pg-rail-frame {
+  --nuance-rail-height: 912px;
+  align-self: flex-end;
+}
+
+.pg-logo-tile {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  background: var(--cds-background);
+}
+
+.pg-top-crop {
+  width: 312px;
+  height: 200px;
+  overflow: hidden;
+}
+
+.pg-top-crop--compact {
+  width: 100px;
+}
+
+.pg-bar-frame {
+  background: var(--cds-background);
+}
+
+.pg-bar-frame--menu {
+  margin-top: 170px;
+}
+
+/* Menu do usuário de exemplo (HU003-PLT-02). */
+.pg-profile-menu {
+  min-width: 200px;
+  margin: 0;
+  padding: 4px 0;
+  list-style: none;
+  background: var(--cds-layer-01);
+  box-shadow: 0 2px 6px var(--cds-shadow);
+}
+
+.pg-profile-menu button {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+  height: 40px;
+  padding: 0 16px;
+  border: 0;
+  background: transparent;
+  color: var(--cds-text-primary);
+  font: inherit;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.pg-profile-menu button:hover {
+  background: var(--cds-layer-hover-01);
+}
+
+.pg-profile-menu button:focus-visible {
+  outline: 2px solid var(--cds-focus);
+  outline-offset: -2px;
+}
+
+.pg-profile-menu svg {
+  fill: var(--cds-icon-primary);
+}
+
+/* Simulação da plataforma. */
+.pg-app-shell {
+  min-height: 100vh;
+}
+
+.pg-app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.pg-app__main {
+  flex: 1;
+  min-width: 0;
+  padding: 32px 48px;
+}
+
+.pg-app__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 16px 0;
+}
+
+.pg-app__links a {
+  color: var(--cds-link-primary);
+}
+
+.pg-app__delivered {
+  margin: 24px 0;
+  border: 0;
+  padding: 0;
+}
+
+.pg-app__form {
+  display: grid;
+  max-width: 420px;
+  gap: 16px;
+}
+
+.pg-app__form-actions {
+  display: flex;
+  gap: 1px;
+}
+
+.pg-login {
+  padding: 48px;
+}
+
+/* Abaixo de 672 px a barra fica no rodapé da tela. */
+@media (max-width: 671.98px) {
+  .pg-app {
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+  }
+
+  .pg-app > .nuance-rail--mobile {
+    position: fixed;
+    inset-inline: 0;
+    bottom: 0;
+    z-index: 100;
+  }
+
+  .pg-app__main {
+    padding: 24px 16px 96px;
+  }
+}
