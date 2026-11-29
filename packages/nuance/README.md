@@ -192,7 +192,10 @@ npm view @naagora/design-system version --userconfig .\.npmrc   # confere a vers
 ### 3. Usar o pacote no Figma
 
 - **Figma Make.** Em **Settings**, clique em **Create a kit**, depois em **Assemble your kit**, e escolha o `@naagora/design-system`. No prompt, use **Add context** › **Select a Make kit**. Também dá para pôr o pacote no `package.json` do arquivo do Make.
-- **Code layer.** Use o [exemplo](examples/figma-code-layer/App.tsx). Pela limitação citada acima, a code layer pode precisar do pacote num **registro público** ou **dentro do próprio repositório ou pasta** da code layer (por exemplo, `"@naagora/design-system": "file:./vendor/naagora-design-system-0.1.0.tgz"`).
+- **Code layer.** Não importe este repositório: o fork do Carbon tem cerca de 7,7 GB, e o limite da code layer é 3 GB para repositório e 1 GB para pasta. Use o projeto mínimo [examples/figma-code-layer](examples/figma-code-layer), com cerca de 340 KB sem o `node_modules`. Ele traz o pacote embutido em `vendor/` (`file:./vendor/naagora-design-system-0.1.0.tgz`), porque a code layer não aceita registro privado com login. As dependências públicas, como `@carbon/react`, vêm do npm.
+  1. Copie a pasta para fora do monorepo e ponha o `.tgz` em `vendor/`.
+  2. Rode `npm install` e `npm run build` para conferir.
+  3. Crie a code layer a partir da pasta (upload) ou de um repositório pequeno só com ela.
 
 ## Limites conhecidos
 
