@@ -1,0 +1,73 @@
+{
+  "name": "@naagora/design-system",
+  "version": "0.1.0",
+  "description": "Design system da Nuance: Carbon Design System com o tema da Nuance e o navigation rail (HT-007).",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": [
+    "*.css",
+    "./dist/index.js"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./icons": {
+      "types": "./dist/icons.d.ts",
+      "import": "./dist/icons.js"
+    },
+    "./styles.css": "./dist/styles.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Naagora/carbonNuance.git",
+    "directory": "packages/nuance"
+  },
+  "scripts": {
+    "build:theme": "node scripts/build-theme.mjs",
+    "build": "node scripts/build-theme.mjs && vite build --config vite.lib.config.ts && tsc -p tsconfig.build.json",
+    "dev": "vite --config vite.playground.config.ts",
+    "preview": "vite preview --config vite.playground.config.ts",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0 || ^19.0.0",
+    "react-dom": "^18.2.0 || ^19.0.0"
+  },
+  "dependencies": {
+    "@carbon/icons-react": "workspace:^",
+    "@carbon/react": "workspace:^"
+  },
+  "devDependencies": {
+    "@carbon/styles": "workspace:^",
+    "@carbon/themes": "workspace:^",
+    "@ibm/plex-mono": "^1.1.0",
+    "@ibm/plex-sans": "^1.1.0",
+    "@playwright/test": "^1.55.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/react": "~19.3.0",
+    "@types/react-dom": "~19.3.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "axe-core": "^4.10.3",
+    "jsdom": "^26.1.0",
+    "react": "~19.3.0",
+    "react-dom": "~19.3.0",
+    "sass": "^1.89.2",
+    "typescript": "^5.8.3",
+    "vite": "^6.4.6",
+    "vitest": "^3.2.4"
+  }
+}

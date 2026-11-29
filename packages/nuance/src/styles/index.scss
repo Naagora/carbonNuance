@@ -1,0 +1,12 @@
+// CSS completo do design system da Nuance:
+// 1. Carbon completo (@carbon/styles), sem as fontes da CDN da IBM;
+// 2. tema da Nuance: só os tokens que diferem dos temas oficiais (gerado do Figma);
+// 3. componentes próprios da Nuance (navigation rail e logo).
+// A IBM Plex embutida no pacote vem de src/fonts/plex.css, importado em src/index.ts.
+
+@use '@carbon/styles/scss/config' with (
+  $css--font-face: false
+);
+@use '@carbon/styles';
+@use '../theme/overrides.generated';
+@use '../components/NavigationRail/navigation-rail';

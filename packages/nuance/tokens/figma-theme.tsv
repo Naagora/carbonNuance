@@ -1,0 +1,234 @@
+# Coleção "Theme" da biblioteca Nuance | Carbon Design System (arquivo vlUeyrCLi54qUQtp98jjY7).
+# Exportada só para leitura pelo conector do Figma em 29/11/2026, com os aliases resolvidos.
+# Colunas: variável no Figma, White, Gray 10, Gray 90, Gray 100.
+# "b:<nome>" = variável da coleção Brand primitives (sintaxe var(--brand-<nome>)); "#..." = valor literal ou paleta do Carbon.
+# Fora desta exportação (não são tokens de tema do Carbon): Charts, Gantt, Carbon for IBM Products, App Icons,
+# Content switcher (low contrast), Inverse White + Black, Tag/Outline, Tag/Selectable e as variáveis booleanas.
+Background/background	#ffffff	b:gray-10	b:gray-90	b:gray-100
+Background/background-hover	#908d881f	#908d881f	#908d8829	#908d8829
+Background/background-active	#908d8880	#908d8880	#908d8866	#908d8866
+Background/background-selected	#908d8833	#908d8833	#908d883d	#908d883d
+Background/background-selected-hover	#908d8852	#908d8852	#908d8852	#908d8852
+Background/background-inverse	b:gray-80	b:gray-80	b:gray-10	b:gray-10
+Background/background-inverse-hover	b:gray-80-hover	b:gray-80-hover	b:gray-10-hover	b:gray-10-hover
+Background/background-brand	b:blue-60	b:blue-60	b:blue-60	b:blue-60
+Layer/layer-01	b:gray-10	#ffffff	b:gray-80	b:gray-90
+Layer/layer-02	#ffffff	b:gray-10	b:gray-70	b:gray-80
+Layer/layer-03	b:gray-10	#ffffff	b:gray-60	b:gray-70
+Layer/layer-background-00	#ffffff	b:gray-10	b:gray-90	b:gray-100
+Layer/layer-background-01	b:gray-10	#ffffff	b:gray-80	b:gray-90
+Layer/layer-background-02	#ffffff	b:gray-10	b:gray-70	b:gray-80
+Layer/layer-hover-01	b:gray-10-hover	b:gray-10-hover	b:gray-80-hover	b:gray-90-hover
+Layer/layer-hover-02	b:gray-10-hover	b:gray-10-hover	b:gray-70-hover	b:gray-80-hover
+Layer/layer-hover-03	b:gray-10-hover	b:gray-10-hover	b:gray-60-hover	b:gray-70-hover
+Layer/layer-active-01	b:gray-30	b:gray-30	b:gray-60	b:gray-70
+Layer/layer-active-02	b:gray-30	b:gray-30	b:gray-50	b:gray-60
+Layer/layer-active-03	b:gray-30	b:gray-30	b:gray-80	b:gray-50
+Layer/layer-selected-01	b:gray-20	b:gray-20	b:gray-70	b:gray-80
+Layer/layer-selected-02	b:gray-20	b:gray-20	b:gray-60	b:gray-70
+Layer/layer-selected-03	b:gray-20	b:gray-20	b:gray-70	b:gray-60
+Layer/layer-selected-hover-01	b:gray-20-hover	b:gray-20-hover	b:gray-70-hover	b:gray-80-hover
+Layer/layer-selected-hover-02	b:gray-20-hover	b:gray-20-hover	b:gray-60-hover	b:gray-70-hover
+Layer/layer-selected-hover-03	b:gray-20-hover	b:gray-20-hover	b:gray-70-hover	b:gray-60-hover
+Layer/layer-selected-inverse	b:gray-100	b:gray-100	b:gray-10	b:gray-10
+Layer/layer-selected-disabled	b:gray-50	b:gray-50	b:gray-50	b:gray-60
+Layer accent/layer-accent-01	b:gray-20	b:gray-20	b:gray-70	b:gray-80
+Layer accent/layer-accent-02	b:gray-20	b:gray-20	b:gray-60	b:gray-70
+Layer accent/layer-accent-03	b:gray-20	b:gray-20	b:gray-50	b:gray-60
+Layer accent/layer-accent-hover-01	b:gray-20-hover	b:gray-20-hover	b:gray-70-hover	b:gray-80-hover
+Layer accent/layer-accent-hover-02	b:gray-20-hover	b:gray-20-hover	b:gray-60-hover	b:gray-70-hover
+Layer accent/layer-accent-hover-03	b:gray-20-hover	b:gray-20-hover	b:gray-50-hover	b:gray-60-hover
+Layer accent/layer-accent-active-01	b:gray-40	b:gray-40	b:gray-60	b:gray-70
+Layer accent/layer-accent-active-02	b:gray-40	b:gray-40	b:gray-80	b:gray-50
+Layer accent/layer-accent-active-03	b:gray-40	b:gray-40	b:gray-70	b:gray-80
+Field/field-01	b:gray-10	#ffffff	b:gray-80	b:gray-90
+Field/field-02	#ffffff	b:gray-10	b:gray-70	b:gray-80
+Field/field-03	b:gray-10	#ffffff	b:gray-60	b:gray-70
+Field/field-hover-01	b:gray-10-hover	b:gray-10-hover	b:gray-80-hover	b:gray-90-hover
+Field/field-hover-02	b:gray-10-hover	b:gray-10-hover	b:gray-70-hover	b:gray-80-hover
+Field/field-hover-03	b:gray-10-hover	b:gray-10-hover	b:gray-60-hover	b:gray-70-hover
+Border/border-subtle-00	b:gray-20	b:gray-30	b:gray-70	b:gray-80
+Border/border-subtle-01	b:gray-30	b:gray-20	b:gray-60	b:gray-70
+Border/border-subtle-02	b:gray-20	b:gray-30	b:gray-50	b:gray-60
+Border/border-subtle-03	b:gray-30	b:gray-20	b:gray-50	b:gray-60
+Border/border-subtle-selected-01	b:gray-30	b:gray-30	b:gray-50	b:gray-60
+Border/border-subtle-selected-02	b:gray-30	b:gray-30	b:gray-40	b:gray-50
+Border/border-subtle-selected-03	b:gray-30	b:gray-30	b:gray-40	b:gray-50
+Border/border-strong-01	b:gray-50	b:gray-50	b:gray-50	b:gray-60
+Border/border-strong-02	b:gray-50	b:gray-50	b:gray-40	b:gray-50
+Border/border-strong-03	b:gray-50	b:gray-50	b:gray-30	b:gray-40
+Border/border-tile-01	b:gray-30	b:gray-40	b:gray-60	b:gray-70
+Border/border-tile-02	b:gray-40	b:gray-30	b:gray-50	b:gray-60
+Border/border-tile-03	b:gray-30	b:gray-40	b:gray-40	b:gray-50
+Border/border-inverse	b:gray-100	b:gray-100	b:gray-10	b:gray-10
+Border/border-disabled	b:gray-30	b:gray-30	#908d8880	#908d8880
+Border/border-interactive	b:blue-60	b:blue-60	b:blue-50	b:blue-50
+Text/text-primary	b:gray-100	b:gray-100	b:gray-10	b:gray-10
+Text/text-secondary	b:gray-70	b:gray-70	b:gray-30	b:gray-30
+Text/text-placeholder	b:gray-40	b:gray-40	b:gray-60	b:gray-60
+Text/text-on-color	#ffffff	#ffffff	#ffffff	#ffffff
+Text/text--on-color-disabled	b:gray-50	b:gray-50	#ffffff40	#ffffff40
+Text/text-helper	b:gray-60	b:gray-60	b:gray-50	b:gray-50
+Text/text-error	#da1e28	#da1e28	#ffb3b8	#ff8389
+Text/text-inverse	#ffffff	#ffffff	b:gray-100	b:gray-100
+Text/text-disabled	#15171940	#15171940	#f5ede240	#f5ede240
+Link/link-primary	b:blue-60	b:blue-60	b:blue-40	b:blue-40
+Link/link-primary-hover	b:blue-70	b:blue-70	b:blue-30	b:blue-30
+Link/link-secondary	b:blue-70	b:blue-70	b:blue-30	b:blue-30
+Link/link-inverse	b:blue-40	b:blue-40	b:blue-60	b:blue-60
+Link/link-inverse-hover	b:blue-30	b:blue-30	b:blue-70	b:blue-70
+Link/link-inverse-active	b:gray-10	b:gray-10	b:gray-100	b:gray-100
+Link/link-visited	#8a3ffc	#8a3ffc	#be95ff	#be95ff
+Link/link-inverse-visited	#be95ff	#be95ff	#8a3ffc	#8a3ffc
+Icon/icon-primary	b:gray-100	b:gray-100	b:gray-10	b:gray-10
+Icon/icon-secondary	b:gray-70	b:gray-70	b:gray-30	b:gray-30
+Icon/icon-on-color	#ffffff	#ffffff	#ffffff	#ffffff
+Icon/icon-on-color-disabled	b:gray-50	b:gray-50	#ffffff40	#ffffff40
+Icon/icon-interactive	b:blue-60	b:blue-60	#ffffff	#ffffff
+Icon/icon-inverse	#ffffff	#ffffff	b:gray-100	b:gray-100
+Icon/icon-disabled	#15171940	#15171940	#f5ede240	#f5ede240
+Button/button-primary	b:blue-60	b:blue-60	b:blue-60	b:blue-60
+Button/button-primary-hover	b:blue-60-hover	b:blue-60-hover	b:blue-60-hover	b:blue-60-hover
+Button/button-primary-active	b:blue-80	b:blue-80	b:blue-80	b:blue-80
+Button/button-secondary	b:gray-80	b:gray-80	b:gray-60	b:gray-60
+Button/button-secondary-hover	b:gray-80-hover	b:gray-80-hover	b:gray-60-hover	b:gray-60-hover
+Button/button-secondary-active	b:gray-60	b:gray-60	b:gray-80	b:gray-80
+Button/button-tertiary	b:blue-60	b:blue-60	#ffffff	#ffffff
+Button/button-tertiary-hover	b:blue-60-hover	b:blue-60-hover	b:gray-10	b:gray-10
+Button/button-tertiary-active	b:blue-80	b:blue-80	b:gray-30	b:gray-30
+Button/button-danger-primary	#da1e28	#da1e28	#da1e28	#da1e28
+Button/button-danger-secondary	#da1e28	#da1e28	#ff8389	#fa4d56
+Button/button-danger-hover	#b81922	#b81922	#b81922	#b81922
+Button/button-danger-active	#750e13	#750e13	#750e13	#750e13
+Button/button-separator	b:gray-20	b:gray-20	b:gray-100	b:gray-100
+Button/button-disabled	b:gray-30	b:gray-30	b:gray-60	b:gray-70
+Support/support-error	#da1e28	#da1e28	#ff8389	#fa4d56
+Status/status-red	#da1e28	#da1e28	#fa4d56	#fa4d56
+Status/status-orange	#ff832b	#ff832b	#ff832b	#ff832b
+Status/status-yellow	#f1c21b	#f1c21b	#f1c21b	#f1c21b
+Status/status-purple	#8a3ffc	#8a3ffc	#a56eff	#a56eff
+Status/status-green	#24a148	#24a148	#24a148	#24a148
+Status/status-blue	b:blue-70	b:blue-70	b:blue-50	b:blue-50
+Status/status-gray	b:gray-70	b:gray-70	b:gray-50	b:gray-50
+Status/status-yellow-stroke	#8e6a00	#8e6a00	#ffffff00	#ffffff00
+Status/status-orange-stroke	#ba4e00	#ba4e00	#ffffff00	#ffffff00
+Support/support-success	#24a148	#24a148	#42be65	#42be65
+Support/support-warning	#f1c21b	#f1c21b	#f1c21b	#f1c21b
+Support/support-info	b:blue-70	b:blue-70	b:blue-50	b:blue-50
+Support/support-error-inverse	#fa4d56	#fa4d56	#da1e28	#da1e28
+Support/support-success-inverse	#42be65	#42be65	#24a148	#24a148
+Support/support-warning-inverse	#f1c21b	#f1c21b	#f1c21b	#f1c21b
+Support/support-info-inverse	b:blue-50	b:blue-50	b:blue-70	b:blue-70
+Support/support-caution-major	#ff832b	#ff832b	#ff832b	#ff832b
+Support/support-caution-minor	#f1c21b	#f1c21b	#f1c21b	#f1c21b
+Support/support-undefined	#8a3ffc	#8a3ffc	#a56eff	#a56eff
+Focus/focus	b:blue-60	b:blue-60	#ffffff	#ffffff
+Focus/focus-inset	#ffffff	#ffffff	b:gray-100	b:gray-100
+Focus/focus-inverse	#ffffff	#ffffff	b:blue-60	b:blue-60
+Miscellaneous/interactive	b:blue-60	b:blue-60	b:blue-50	b:blue-50
+Miscellaneous/highlight	b:blue-20	b:blue-20	b:blue-80	b:blue-90
+Miscellaneous/toggle-off	b:gray-50	b:gray-50	b:gray-50	b:gray-60
+Miscellaneous/overlay	#00000099	#00000099	#00000099	#00000099
+Miscellaneous/skeleton-element	b:gray-30	b:gray-30	b:gray-70	b:gray-70
+Miscellaneous/skeleton-background	b:gray-10-hover	b:gray-10-hover	b:gray-80-hover	b:gray-80-hover
+Notification/notification-info-background	b:blue-10	b:blue-10	b:gray-80	b:gray-90
+Notification/notification-info-border	#01559a4d	#01559a4d	#568fce80	#568fce80
+Notification/notification-success-background	#defbe6	#defbe6	b:gray-80	#252628
+Notification/notification-success-border	#24a1484d	#24a1484d	#42be6580	#42be6580
+Notification/notification-error-background	#fff1f1	#fff1f1	b:gray-80	b:gray-90
+Notification/notification-error-border	#da1e284d	#da1e284d	#ff838980	#ff838980
+Notification/notification-warning-background	#fcf4d6	#fcf4d6	b:gray-80	b:gray-90
+Notification/notification-warning-border	#f1c21b4d	#f1c21b4d	#f1c21b80	#f1c21b80
+Notification/notification-action-hover	#ffffff	#ffffff	b:gray-80-hover	b:gray-90-hover
+Notification/notification-action-tertiary-inverse	#ffffff	#ffffff	b:blue-60	b:blue-60
+Notification/notification-action-tertiary-inverse-text	#121619	b:gray-100	#ffffff	#ffffff
+Notification/notification-action-tertiary-inverse-hover	b:gray-10-hover	b:gray-10-hover	b:blue-70	b:blue-70
+Tag/Blue/tag-background	b:blue-20	b:blue-20	b:blue-70	b:blue-70
+Tag/Blue/tag-color	b:blue-70	b:blue-70	b:blue-20	b:blue-20
+Tag/Blue/tag-hover	b:blue-20-hover	b:blue-20-hover	b:blue-70-hover	b:blue-70-hover
+Tag/Blue/tag-icon	b:blue-70	b:blue-70	b:blue-20	b:blue-20
+Tag/Blue/tag-border-operational	b:blue-40	b:blue-40	b:blue-50	b:blue-50
+Tag/Cyan/tag-background	#bae6ff	#bae6ff	#00539a	#00539a
+Tag/Cyan/tag-color	#00539a	#00539a	#bae6ff	#bae6ff
+Tag/Cyan/tag-hover	#99daff	#99daff	#0066bd	#0066bd
+Tag/Cyan/tag-icon	#00539a	#00539a	#bae6ff	#bae6ff
+Tag/Cyan/tag-border-operational	#33b1ff	#33b1ff	#1192e8	#1192e8
+Tag/Teal/tag-background	#9ef0f0	#9ef0f0	#005d5d	#005d5d
+Tag/Teal/tag-color	#005d5d	#005d5d	#9ef0f0	#9ef0f0
+Tag/Teal/tag-hover	#57e5e5	#57e5e5	#007070	#007070
+Tag/Teal/tag-icon	#005d5d	#005d5d	#9ef0f0	#9ef0f0
+Tag/Teal/tag-border-operational	#08bdba	#08bdba	#009d9a	#009d9a
+Tag/Green/tag-background	#a7f0ba	#a7f0ba	#0e6027	#0e6027
+Tag/Green/tag-color	#0e6027	#0e6027	#a7f0ba	#a7f0ba
+Tag/Green/tag-hover	#74e792	#74e792	#11742f	#11742f
+Tag/Green/tag-icon	#0e6027	#0e6027	#a7f0ba	#a7f0ba
+Tag/Green/tag-border-operational	#42be65	#42be65	#24a148	#24a148
+Tag/Purple/tag-background	#e8daff	#e8daff	#6929c4	#6929c4
+Tag/Purple/tag-color	#6929c4	#6929c4	#e8daff	#e8daff
+Tag/Purple/tag-hover	#dcc7ff	#dcc7ff	#7c3dd6	#7c3dd6
+Tag/Purple/tag-icon	#6929c4	#6929c4	#e8daff	#e8daff
+Tag/Purple/tag-border-operational	#be95ff	#be95ff	#a56eff	#a56eff
+Tag/Magenta/tag-background	#ffd6e8	#ffd6e8	#9f1853	#9f1853
+Tag/Magenta/tag-color	#9f1853	#9f1853	#ffd6e8	#ffd6e8
+Tag/Magenta/tag-hover	#ffbdda	#ffbdda	#bf1d63	#bf1d63
+Tag/Magenta/tag-icon	#9f1853	#9f1853	#ffd6e8	#ffd6e8
+Tag/Magenta/tag-border-operational	#ff7eb6	#ff7eb6	#ee5396	#ee5396
+Tag/Red/tag-background	#ffd7d9	#ffd7d9	#a2191f	#a2191f
+Tag/Red/tag-color	#a2191f	#a2191f	#ffd7d9	#ffd7d9
+Tag/Red/tag-hover	#ffc2c5	#ffc2c5	#c21e25	#c21e25
+Tag/Red/tag-icon	#a2191f	#a2191f	#ffd7d9	#ffd7d9
+Tag/Red/tag-border-operational	#ff8389	#ff8389	#fa4d56	#fa4d56
+Tag/Orange/tag-background	#ffd9be	#ffd9be	#8a3800	#8a3800
+Tag/Orange/tag-color	#8a3800	#8a3800	#ffd9be	#ffd9be
+Tag/Orange/tag-hover	#ffc69e	#ffc69e	#a84400	#a84400
+Tag/Orange/tag-icon	#8a3800	#8a3800	#ffd9be	#ffd9be
+Tag/Orange/tag-border-operational	#ff832b	#ff832b	#eb6200	#eb6200
+Tag/Yellow/tag-background	#fddc69	#fddc69	#684e00	#684e00
+Tag/Yellow/tag-color	#684e00	#684e00	#fddc69	#fddc69
+Tag/Yellow/tag-hover	#fccd27	#fccd27	#806000	#806000
+Tag/Yellow/tag-icon	#684e00	#684e00	#fddc69	#fddc69
+Tag/Yellow/tag-border-operational	#d2a106	#d2a106	#b28600	#b28600
+Tag/Gray/tag-background	b:gray-20	b:gray-20	b:gray-70	b:gray-70
+Tag/Gray/tag-color	b:gray-100	b:gray-100	b:gray-20	b:gray-20
+Tag/Gray/tag-hover	b:gray-20-hover	b:gray-20-hover	b:gray-70-hover	b:gray-70-hover
+Tag/Gray/tag-icon	b:gray-100	b:gray-100	b:gray-20	b:gray-20
+Tag/Gray/tag-border-operational	b:gray-40	b:gray-40	b:gray-50	b:gray-50
+Tag/Cool gray/tag-background	#dde1e6	#dde1e6	#4d5358	#4d5358
+Tag/Cool gray/tag-color	#121619	#121619	#dde1e6	#dde1e6
+Tag/Cool gray/tag-hover	#cdd3da	#cdd3da	#5d646a	#5d646a
+Tag/Cool gray/tag-icon	#121619	#121619	#dde1e6	#dde1e6
+Tag/Cool gray/tag-border-operational	#a2a9b0	#a2a9b0	#878d96	#878d96
+Tag/Warm gray/tag-background	b:gold-20	b:gold-20	b:gold-70	b:gold-70
+Tag/Warm gray/tag-color	b:gold-100	b:gold-100	b:gold-20	b:gold-20
+Tag/Warm gray/tag-hover	b:gold-20-hover	b:gold-20-hover	b:gold-70-hover	b:gold-70-hover
+Tag/Warm gray/tag-icon	b:gold-100	b:gold-100	b:gold-20	b:gold-20
+Tag/Warm gray/tag-border-operational	b:gold-40	b:gold-40	b:gold-50	b:gold-50
+Tag/High contrast/tag-background	b:gray-80	b:gray-80	b:gray-10	b:gray-10
+Tag/High contrast/tag-color	#ffffff	#ffffff	b:gray-100	b:gray-100
+Tag/High contrast/tag-hover	b:gray-80-hover	b:gray-80-hover	b:gray-10-hover	b:gray-10-hover
+Tag/High contrast/tag-icon	#ffffff	#ffffff	b:gray-100	b:gray-100
+AI/Chat/chat-shell-background	#ffffff	#ffffff	b:gray-90	b:gray-90
+AI/Chat/chat-header-background	#ffffff	#ffffff	b:gray-90	b:gray-90
+AI/AI layer/AI-inner-shadow	#568fce1a	#568fce1a	#568fce29	#568fce29
+AI/AI layer/AI-aura-start	#568fce1a	#568fce1a	#568fce1a	#568fce1a
+AI/AI layer/AI-aura-start-sm	#568fce29	#568fce29	#568fce29	#568fce29
+AI/AI layer/AI-aura-end	#ffffff00	#ffffff00	#00000000	#00000000
+AI/AI layer/AI-border-strong	b:blue-50	b:blue-50	b:blue-40	b:blue-40
+AI/AI layer/AI-border-start	#aec9e7a3	#aec9e7a3	#aec9e75c	#aec9e75c
+AI/AI layer/AI-border-end	b:blue-40	b:blue-40	b:blue-50	b:blue-50
+AI/AI layer/AI-drop-shadow	#1f72c11a	#1f72c11a	#00000047	#00000047
+AI/AI layer/AI-aura-hover-background	b:blue-10	b:blue-10	b:gray-80-hover	b:gray-90-hover
+AI/AI layer/AI-aura-hover-start	#568fce52	#568fce52	#568fce66	#568fce66
+AI/AI layer/AI-aura-hover-end	#ffffff00	#ffffff00	#00000000	#00000000
+AI/AI layer/AI-overlay	#02173080	#02173080	#000000a6	#000000a6
+AI/AI skeleton/AI-skeleton-background	b:blue-20	b:blue-20	#82acda80	#82acda80
+AI/AI skeleton/AI-skeleton-element	b:blue-30	b:blue-30	#82acda4d	#82acda4d
+AI/Chat/chat-prompt-background	#ffffff	#ffffff	b:gray-100	b:gray-100
+AI/Chat/chat-prompt-border-start	b:gray-10	b:gray-10	b:gray-90	b:gray-90
+AI/Chat/chat-prompt-border-end	b:gray-10	b:gray-10	b:gray-90	b:gray-90
+AI/Chat/chat-bubble-agent	#ffffff	#ffffff	b:gray-90	b:gray-90
+AI/Chat/chat-avatar-bot	b:blue-60	b:blue-60	b:blue-50	b:blue-50
+AI/Chat/chat-avatar-agent	b:gray-100	b:gray-100	b:gray-10	b:gray-10
+AI/Chat/chat-avatar-user	b:gray-100	b:gray-100	b:gray-10	b:gray-10
+Logo/logo-primary	b:gray-100	b:gray-100	b:logo-addon	b:logo-addon
+Logo/logo-accent	b:blue-60	b:blue-60	b:blue-60	b:blue-60
