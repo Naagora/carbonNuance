@@ -179,8 +179,12 @@ cd C:\dev\carbonNuance\packages\nuance
 # cole o trecho copiado do Figma em packages\nuance\.npmrc (está no .gitignore; não faça commit)
 node ..\..\.yarn\releases\yarn-4.10.3.cjs run build
 node ..\..\.yarn\releases\yarn-4.10.3.cjs pack --out naagora-design-system-%v.tgz
-npm publish .\naagora-design-system-0.1.0.tgz
+npm publish .\naagora-design-system-0.1.0.tgz --userconfig .\.npmrc
+npm view @naagora/design-system version --userconfig .\.npmrc   # confere a versão publicada
 ```
+
+- **Por que `--userconfig`.** Dentro do monorepo do Carbon, o npm trata `packages/nuance` como workspace e ignora o `.npmrc` da pasta. O `--userconfig` aponta para ele explicitamente.
+- **Versão 0.1.0.** Foi publicada em 29/11/2026.
 
 - **Por que publicar o `.tgz`.** O `.tgz` gerado pelo `yarn pack` já tem as versões reais das dependências (`@carbon/react ^1.121.0`, sem `workspace:`). Por isso a publicação é feita a partir dele com o `npm publish`, que lê o `.npmrc` da pasta.
 - **Nova versão.** Para publicar uma nova versão, suba `version` no `package.json`.
